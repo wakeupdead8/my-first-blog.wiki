@@ -20,9 +20,9 @@ You can download the archive or clone the repository and install the requirement
 
 ### Steps for installing the project:
 
-1.Install Python version 3.5.2
-2.Install pip package manager.
-3.Copy or download the repository.
-4.Create a virtual environment (optional).
-5.Install dependencies from a file **requirements.txt** using the command: pip install -r requirements.txt
-6.In the console line type: python manage.py runserver
+* 1.Install Python version 3.5.2
+* 2.Install pip package manager.
+* 3.Copy or download the repository.
+* 4.Create a virtual environment (optional).
+* 5.Install dependencies from a file **requirements.txt** using the command: pip install -r requirements.txt
+* 6.In the console line type: python manage.py runserver
